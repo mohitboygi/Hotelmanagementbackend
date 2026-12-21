@@ -1,18 +1,15 @@
-
 {
  "name": "tabletap-backend",
- "version": "0.1.0",
+ "version": "1.0.0",
  "private": true,
  "main": "server.js",
  "scripts": {
   "start": "node server.js",
   "migrate": "node tools.js migrate",
-  "seed": "node tools.js seed",
+  "stock": "node tools.js stock",
   "hash": "node tools.js hash"
  },
- "engines": {
-  "node": ">=18"
- },
+ "engines": { "node": ">=18" },
  "dependencies": {
   "bcryptjs": "^2.4.3",
   "cors": "^2.8.5",
