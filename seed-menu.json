@@ -4,7 +4,7 @@
   "price": 229,
   "veg": true,
   "category": "Starters",
-  "emoji": "🥟"
+  "emoji": "🍢"
  },
  {
   "name": "Veg Spring Rolls",
@@ -18,21 +18,21 @@
   "price": 179,
   "veg": true,
   "category": "Starters",
-  "emoji": "🥟"
+  "emoji": "🍢"
  },
  {
   "name": "Chicken Tikka",
   "price": 279,
   "veg": false,
   "category": "Starters",
-  "emoji": "🥟"
+  "emoji": "🍢"
  },
  {
   "name": "Crispy Corn",
   "price": 169,
   "veg": true,
   "category": "Starters",
-  "emoji": "🥟"
+  "emoji": "🌽"
  },
  {
   "name": "Margherita Pizza",
@@ -53,7 +53,7 @@
   "price": 369,
   "veg": true,
   "category": "Pizza",
-  "emoji": "🍕"
+  "emoji": "🍢"
  },
  {
   "name": "Veg Supreme Pizza",
@@ -95,7 +95,7 @@
   "price": 399,
   "veg": false,
   "category": "Pizza",
-  "emoji": "🍕"
+  "emoji": "🍢"
  },
  {
   "name": "Pepperoni Pizza",
